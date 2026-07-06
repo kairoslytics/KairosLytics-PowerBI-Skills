@@ -16,8 +16,8 @@ Claude Code skills for building Power BI dashboards end-to-end: dataset + design
 ## Install (personal — available across all your projects)
 
 ```bash
-git clone https://github.com/<your-username>/KairosLytics-PowerBI-Skills.git ~/.claude/skills-src
-cp -r ~/.claude/skills-src/powerbi-* ~/.claude/skills/
+git clone https://github.com/kairoslytics/KairosLytics-PowerBI-Skills.git ~/.claude/skills-src/KairosLytics-PowerBI-Skills
+cp -r ~/.claude/skills-src/KairosLytics-PowerBI-Skills/powerbi-* ~/.claude/skills/
 ```
 
 Verify:
@@ -27,8 +27,8 @@ claude skills list
 
 Whenever this repo gets updated (a skill fixed or improved), re-pull and re-copy:
 ```bash
-cd ~/.claude/skills-src && git pull
-cp -r ~/.claude/skills-src/powerbi-* ~/.claude/skills/
+cd ~/.claude/skills-src/KairosLytics-PowerBI-Skills && git pull
+cp -r ./powerbi-* ~/.claude/skills/
 ```
 
 ## Typical use
